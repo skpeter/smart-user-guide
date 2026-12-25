@@ -23,6 +23,8 @@
     "Galvan": 2794,
     "La Reina": 2834,
     "Gouie": 3252,
+    "Slade": 2953,
+    "Burnette": 3684,
     "None": null
   },
   "stages": {
@@ -38,6 +40,13 @@
     "Crystal Oasis": null,
     "Tempest Peak": null,
     "Forest Understory": null,
-    "Stormswept Pillar": null
+    "Stormswept Pillar": null,
+    "Metal Graveyard": null,
+    "Metal Refinery": null,
+    "Armada Flagship": null,
+    "Underground Arena": null,
+    "Eternal Throne Room": null,
+    "Low Poly Fire Capital": null,
+    "Volcanic Throne Room": null
   }
 }
