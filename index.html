@@ -28,8 +28,6 @@
             <li>Street Fighter 6</li>
             <li>Guilty Gear -STRIVE-</li>
             <li>UNDER NIGHT IN-BIRTH II</li>
-            <li>MARVEL Tōkon: Fighting Souls</li>
-            <li>Avatar Legends: The Fighting Game</li>
             <li>...and more to come.</li>
         </ul>
         <p>Make your TOing life easier while you focus on other things of your tournament while matches get automatically reported for you.</p>
@@ -43,11 +41,11 @@
             <h4>User Guide</h4>
             <ul class="list-group">
                 <li class="list-group-item"><a href="#requirements">Requirements</a></li>
-                <li class="list-group-item"><a href="#quickstart">Get started</a></li>
-                <li class="list-group-item"><a href="#installation">Help with your game connection</a></li>
-                <li class="list-group-item"><a href="#usage">During your tournament</a></li>
-                <li class="list-group-item"><a href="#features">Optional extras</a></li>
-                <li class="list-group-item"><a href="#troubleshooting">Troubleshooting</a></li>
+                <li class="list-group-item"><a href="#quickstart">Quick Start</a></li>
+                <li class="list-group-item"><a href="#installation">Installation and Setup</a></li>
+                <li class="list-group-item"><a href="#usage">Usage</a></li>
+                <li class="list-group-item"><a href="#features">Additional Features and Tips</a></li>
+                <li class="list-group-item"><a href="#troubleshooting">Potential Issues and Troubleshooting</a></li>
                 <li class="list-group-item"><a href="#contact">Contact</a></li>
             </ul>
         </nav>
@@ -69,136 +67,121 @@
         </section>
         
         <section id="quickstart" class="mb-5">
-            <h2>Get started</h2>
-
-            <h4>1. Download S.M.A.R.T.</h4>
-            <p>Subscribe on <a target="_blank" rel="noopener noreferrer" href="https://ko-fi.com/teampolygon">Ko-Fi</a> (or on <a target="_blank" rel="noopener noreferrer" href="https://livepix.gg/teampolygonbr/apoiar">LivePix if you're in Brazil</a>), then get the download from our <a target="_blank" rel="noopener noreferrer" href="https://discord.gg/zecMKvF8b5">Discord server</a>.</p>
-            <p>You only need to pay once to keep using the app. Staying subscribed supports future updates and gives you dedicated support.</p>
-            <p>S.M.A.R.T. is made for Windows. There is also a Linux version, which we test less. If you use Linux, talk to us on Discord before you subscribe.</p>
-
-            <h4>2. Unzip it and open <code>smart.exe</code></h4>
-            <p>Keep <code>smart.exe</code> in the same folder as <code>_internal</code>. For a desktop icon, make a shortcut instead of moving the file.</p>
-
-            <h4>3. Follow the Setup window</h4>
-            <p>It opens the first time and checks each step for you:</p>
+            <h2>Quick Start</h2>
+            <p>If any of these instructions don't feel clear, try going through the more in-depth guide on the <a href="#installation">Installation and Setup</a> and <a href="#usage">Usage</a> sections.</p>
+            <h4>Getting it Up and Running</h4>
             <ul>
-                <li><strong>start.gg account:</strong> lets S.M.A.R.T. report results. Use an account that can report sets in your tournament. You need a token from start.gg: <a target="_blank" rel="noopener noreferrer" href="https://developer.start.gg/docs/authentication/">here's how to create one</a>. It lasts 1 year.</li>
-                <li><strong>Game connection:</strong> where the game data comes from. S.M.A.R.T. shows the options for your game and how to install them. <a href="#installation">More help below.</a></li>
-                <li><strong>Tournament:</strong> paste your event's link from start.gg.</li>
+                <li>Download S.M.A.R.T. on our <a target=”_blank” href="https://discord.gg/zecMKvF8b5">Discord server (https://discord.gg/zecMKvF8b5)</a> after subscribing to <a target=”_blank” href="https://ko-fi.com/teampolygon">our Ko-Fi page (https://ko-fi.com/teampolygon)</a> or <a href="http://https://livepix.gg/teampolygonbr/apoiar" target="_blank" rel="noopener noreferrer">LivePix if you're from Brazil (https://livepix.gg/teampolygonbr/apoiar)</a></li>
+                <li>Get a start.gg developer token. <a target=”_blank” href="https://developer.start.gg/docs/authentication/">Learn how to do this here (https://developer.start.gg/docs/authentication/)</a></li>
+                <li>Open <kbd>config.ini</kbd></li>
+                <li>On the line that says <kbd>token=</kbd>, copy and paste your start.gg token.</li>
+                <li>Open <kbd>smart.exe</kbd></li>
             </ul>
-            <p>OBS, TournamentStreamHelper and YouTube are optional. Skip them and come back with the <strong>Setup</strong> button whenever you like.</p>
-            <p><img src="img/setup.png" class="img-thumbnail mx-auto d-block app-picture" alt="The Setup window: a checklist with start.gg account, game connection, tournament, OBS, TournamentStreamHelper and YouTube uploads"></p>
+            <h4>Connecting to your Switch</h4>
+            <ul>
+                <li>Choose a data provider, download it and install it on your Switch. Each has their own ups and downs as described when you select them.</li>
+                <li>Click on the text that says <code>Click here to download and install this data provider</code> to get instructions on how to install that mod on your Nintendo Switch</li>
+                <li>Copy and paste the URL of your tournament on the <code>Tournament/Event URL</code> field</li>
+                <li>Insert the IP Address of your Switch on the <code>Provider URL/IP Addr.</code> field if using <code>smush_info</code>, if using anything else, leave it as blank.</li>
+                <ul>
+                    <li>
+                        If you are using <code>ReFramed</code>, you must enable the Statistics plugin and on it enable the Websocket Server
+                    </li>
+                </ul>
+                <li>Click on <code class="text-success">Connect</code></li>
+                <li><strong>Make sure all of the players playing on your setup are using their start.gg tags so S.M.A.R.T. is able to identify them!</strong></li>
+                <li>All set!</li>
+            </ul>
 
-            <h4>4. Click Connect</h4>
-            <p>When you see "Connection successful", you're ready.</p>
-            <p><img src="img/app.png" class="img-thumbnail mx-auto d-block app-picture" alt="The main window of S.M.A.R.T., with the tournament link, stream, game and data provider filled in"></p>
         </section>
 
         <section id="installation" class="mb-5">
-            <h2>Help with your game connection</h2>
-            <p>Click <strong>Setup</strong>, then the button next to <strong>Game connection</strong>. Choose your game to see where its data can come from, with the good and bad sides of each option.</p>
-            <p><img src="img/game-connection.png" class="img-thumbnail mx-auto d-block app-picture" alt="The game connection step: choose the game, the data source and its address, then test the connection"></p>
-
-            <h4>smush_info</h4>
-            <p>Connect the Switch and the PC to the same network before you start the game. Then enter the Switch's IP address, which is in the console's Internet settings:</p>
-            <p><img src="img/switch-ip.jpg" class="img-thumbnail mx-auto d-block app-picture" alt="The Internet page of the Nintendo Switch system settings, with the IP address highlighted"></p>
-
-            <h4>ReFramed</h4>
-            <ol>
-                <li>In the ReFramed app, turn on the Statistics plugin in the Session tab.</li>
-                <li>In the plugin, open Settings and Export and turn on Websocket Server.</li>
-                <li>In S.M.A.R.T., leave the address empty.</li>
-            </ol>
-            <p>Running more than one ReFramed? Give each its own port and enter it as the address, for example <code>127.0.0.1:1336</code>.</p>
-
-            <h4>SmartCV</h4>
-            <p>No mods needed. Open SmartCV and finish its setup. Leave the address empty if it runs on the same PC as S.M.A.R.T.</p>
-
-            <h4>Can't put the console and the PC on the same network?</h4>
-            <p>Turn on the PC's Wi-Fi hotspot and connect the console to it.</p>
+            <h2>Installation and Setup</h2>
+            <h4>Installing the App</h4>
+            <p>Installing and setting up S.M.A.R.T. for the first time takes a bit of work but is relatively simple. First you need to get the S.M.A.R.T. app.</p>
+            <p>As of right now, the app is on private early access through the <a target=”_blank” href="https://ko-fi.com/teampolygon">monthly subscription here (https://ko-fi.com/teampolygon)</a> <a href="https://livepix.gg/teampolygonbr/apoiar" target="_blank" rel="noopener noreferrer">(use LivePix if you're from Brazil)</a>.</p>
+            <p>No subsequent monthly payments are required to continue using the app. You should only continue paying for the subscription if you'd like to support future updates to this project and to receive dedicated support.</p>
+            <p>Once subscribed, you will get access to the download link on our <a target=”_blank” href="https://discord.gg/zecMKvF8b5">Discord server (https://discord.gg/zecMKvF8b5)</a>.</p>
+            <p>The app currently is only tested on Windows, but should also work on Linux and MacOS - if this is your case, you can contact us on the above Discord server before subscribing to help us test on those platforms.</p>
+            <h4>Installing Data Providers</h4>
+            <p>After downloading the app, you must also get one of the supported data providers. For Smash Bros. Ultimate, these are mods you install on your Nintendo Switch (except for <kbd>SmartCV</kbd> as it needs no mods to be installed).</p>
+            <p>Once you open S.M.A.R.T. the app will show you the avaiable ones and how to install them.</p>
+            <p>Here's some additional information on how to use the data providers with S.M.A.R.T.:</p>
+            <ul>
+                <li><strong><em>New!</em> SmartCV</strong>: S.M.A.R.T. receives data through the SmartCV app. Once you've downloaded and went through the setup process, it should already be sending data to S.M.A.R.T. if you set your <kbd>config.ini</kbd> file correctly.</li>
+                <li><strong>ReFramed</strong>: S.M.A.R.T. receives data through the ReFramed app. Once you've downloaded, installed the app and connected it to your Nintendo Switch, you must enable the Statistics plugin on the "Session" tab. Once that is enabled go to "Settings and Export" inside the plugin and make sure the Websocket Server is active. <em>If you're running multiple instances of S.M.A.R.T. and ReFramed, you must then specify a different port than the default (1337) then add the port number at the end of your local IP address (example: 127.0.0.1:1336).</em></li>
+                <li><strong>smush_info</strong>: No additional setup is required but the console needs to be connected to the same network as the computer S.M.A.R.T. is running on before the game starts. <em>Your provider URL/IP is the IP Address of the Nintendo Switch. You can find out which IP Address your Switch is on by accessing the Internet section on the console settings.</em></li>
+            </ul>
+            <p>Once that's done, you should be good to go!</p>
         </section>
-
+        
         <section id="usage" class="mb-5">
-            <h2>During your tournament</h2>
-
-            <h4>Tell S.M.A.R.T. which sets to report</h4>
-            <p>Fill in <strong>Stream / Station</strong> with one of these:</p>
-            <div class="table-responsive">
-                <table class="table">
-                    <thead>
-                        <tr><th scope="col">You enter</th><th scope="col">S.M.A.R.T. reports</th></tr>
-                    </thead>
-                    <tbody>
-                        <tr><td>Your stream's name</td><td>Sets assigned to that stream on start.gg</td></tr>
-                        <tr><td>A station number</td><td>Sets assigned to that station on start.gg</td></tr>
-                        <tr><td>Nothing</td><td>The set between the two players it recognizes by their tags</td></tr>
-                    </tbody>
-                </table>
-            </div>
-            <p>A stream or station is the most reliable. Add yours on start.gg under <strong>Stations &amp; Streams</strong> (<a target="_blank" rel="noopener noreferrer" href="https://help.start.gg/en/articles/13766371-streams-and-stations">start.gg's help page</a>):</p>
-            <p><img src="img/stream-setup.jpg" class="img-thumbnail mx-auto d-block" alt="The Stations and Streams page on start.gg, with a stream and three stations"></p>
-            <p>Then assign each set in the bracket before it starts:</p>
-            <p><img src="img/assign.jpg" class="img-thumbnail mx-auto d-block" alt="Assigning a set on start.gg: move the mouse over the set, click the screen icon, then choose the stream or station"></p>
-            <p>You can assign several sets at once. S.M.A.R.T. moves to the next one by itself, which is handy for top 8.</p>
-
-            <h4>Ask players to use their start.gg tag in the game</h4>
-            <p>One matching tag is enough for S.M.A.R.T. to know who is on each side.</p>
-
-            <h4>Names on the wrong side?</h4>
-            <p>Click <strong>Swap Players</strong>. For a set that has already finished, open <strong>Set History</strong>.</p>
-
-            <h4>Finals are best of 5?</h4>
-            <p>Add "BO5" to the phase name on start.gg, for example "Top 8 BO5". S.M.A.R.T. changes <strong>Best Of</strong> when it gets there.</p>
-            <p><img src="img/besta.jpg" class="img-thumbnail mx-auto d-block" alt="The Bracket Setup page on start.gg, with a phase called Top 4 (BO5)"></p>
-
-            <h4>Two setups on one PC?</h4>
-            <p>Click <strong>+</strong> at the top of S.M.A.R.T. to add a tab for each.</p>
+            <h2>Usage</h2>
+            <h4>Connecting to the Console</h4>
+            <p>This is how S.M.A.R.T. looks like once you open it:</p>
+            <p><img src="img/app.jpg" class="img-thumbnail mx-auto d-block" alt="How the S.M.A.R.T. app looks like when you launch it"></p>
+            <p>If you set up your config.ini file prior to this step, all of these fields should be mostly set up. We'll go through them all anyway:</p>
+            <ul>
+                <li><code>Best Of</code>: How many games a set should go to in order to determine a winner. This can change dynamically based on the start.gg phase - check <a href="#features">Additional Features and Tips</a> for how.</li>
+                <li><code>Tournament/Event URL</code>: URL of the tournament where data will be reported to on start.gg. An example would be: <a target=”_blank” href="https://www.start.gg/tournament/smash-station-87-1/event/cps-nextgen">https://www.start.gg/tournament/smash-station-87-1/event/cps-nextgen</a>. The event part of the URL is required if working with stations instead of a stream.</li>
+                <li><code>Stream/Station</code>: Which setup this instance of S.M.A.R.T. should report to on start.gg. Can be a stream name or a station number. <strong>Leave blank to enable Automatic Mode - more info below.</strong></li>
+                <li><code>Game Data Provider</code>: Select the data provider you want to use. Once a provider is selected, the app will show you what you can or can not do with it, alongside a link to download and install it.</li>
+                <li><code>Provider URL/Ip Addr.</code>: URL or IP Address of the console where the data will come from. If using providers where the data comes from your own PC, leave this field empty.</li>
+                <li><code>Enable OBS functions?</code>: Set whether the S.M.A.R.T. app will interact with OBS. OBS settings must be defined on <code>config.ini</code> before enabling.</li>
+                <li><code class="text-success">Connect</code>: Connect to the console / data provider.</li>
+                <li><code class="text-success">Swap Players</code>: Manually swap the results of the match being played between players.</li>
+            </ul>
+            <p>Once clicking on <code class="text-success">Connect</code>, the app will connect to the console in order to receive data. The console must be on the same network as the computer where S.M.A.R.T. is being run.</p>
+            <p>If having both devices on the same network is an issue, we recommend setting up a WiFi Hotspot on the computer to which the console can connect to.</p>
+            <p>You can click on <strong>More Settings</strong> if you want to customize more of S.M.A.R.T., although all settings are meant to give you a good experience out of the box.</p>
+            <p>Highlight each option to get a description of what it means.</p>
+            <h4>Tag Database</h4>
+            <p>If you run a local and have knowledge that some players go by specific tags, you can populate this using the tags.csv file.</p>
+            <p>By default, S.M.A.R.T. will populate this tag database with data from previously played tournament matches. However you can edit this file as you see fit.</p>
+            <p>The first column is the in-game tag the player uses. The second column is the start.gg tag the user goes by. <em>Do not include prefixes or clan tags on this tag.</em></p>
+            <h4>Getting Matches to be Reported Beforehand</h4>
+            <p>The recommended way to let S.M.A.R.T. report results to you is by indicating to it which matches are to be played on the stream or station before they happen. <a target=”_blank” href="https://help.start.gg/en/articles/1465692-adding-streams-and-creating-stations">This page shows you how to do that (https://help.start.gg/en/articles/1465692-adding-streams-and-creating-stations)</a></p>
+            <p>You only need to add the number of stations you feel you'll be able to use with S.M.A.R.T. If you're only using it with a stream setup, creating stations is not needed.</p>
+            <p>Then, once your tournament starts, you must indicate to S.M.A.R.T. which set is to be played on the stream or station before the match starts. Here's how to do it on the bracket page:</p>
+            <p><img src="img/assign.jpg" class="img-thumbnail mx-auto d-block" alt="Example of a start.gg stations & streams page should look"></p>
+            <p>You can assign multiple sets for a station or stream and they'll be put in a queue, and S.M.A.R.T. will start reporting results for the first set assigned to that station or stream, automatically reporting results for the next ones as they happen. This can be useful for the Top 8 or Top 4 section of the tournament, where matches are usually called at a specific order.</p>
+            <h6>S.M.A.R.T. will try to detect who's playing on each side through the use of in-game tags.</h6>
+            <p><em>If at least one of the players is using the same tag in-game as on start.gg, the app will be able to correctly report the results regardless of the side they are playing. Due to this, it's <strong>highly recommended</strong> to instruct the players at your tournament to use in-game tags that are similar to their start.gg tag when playing on S.M.A.R.T. connected consoles.</em></p>
+            <p>If this is not the case and/or for some other reason S.M.A.R.T. is not able to accurately detect the order of players playing in a match, you can fix it using the <code class="text-success">Swap Players</code> button.</p>
         </section>
-
+        
         <section id="features" class="mb-5">
-            <h2>Optional extras</h2>
-            <p>Click <strong>Setup</strong> to connect any of these. To change how they work, open <strong>More Settings</strong> and hold the mouse over an option to see what it does.</p>
-
-            <h4>OBS</h4>
-            <p>Switch scenes, show replays and record each set to its own file. <strong>Enable OBS functions?</strong> turns on when you enter a stream name, and off for a station number.</p>
-
-            <h4>TournamentStreamHelper</h4>
-            <p><a target="_blank" rel="noopener noreferrer" href="https://github.com/joaorb64/TournamentStreamHelper">TournamentStreamHelper</a> is a free scoreboard for tournament streams. S.M.A.R.T. keeps its names, characters and score up to date.</p>
-            <p>Open it before you click Connect. You don't need to choose a tournament or stream there.</p>
-
-            <h4>YouTube</h4>
-            <p>Upload each recorded set with its title filled in. OBS recording must be on. Setup takes about five minutes, and Google may ask you to sign in again every 7 days.</p>
-
-            <h4>Tag list</h4>
-            <p>If a regular uses a different tag in the game, add a line to <code>tags.csv</code>, in the S.M.A.R.T. folder. Put the game tag first and the start.gg tag second, without team prefixes:</p>
-            <pre class="bg-light border rounded p-3"><code>GameTag, StartggTag</code></pre>
-            <p>S.M.A.R.T. never changes this file.</p>
+            <h4>Integrating with TournamentStreamHelper</h4>
+            <p>TournamentStreamHelper is a scoreboard app for tournament livestreams. It has a lot of robust features, while also being free to use and open-source.</p>
+            <p><a target=”_blank” href="https://github.com/joaorb64/TournamentStreamHelper">You can check out TournamentStreamHelper here (https://github.com/joaorb64/TournamentStreamHelper)</a>.</p>
+            <p>S.M.A.R.T. is able to seamlessly integrate with TournamentStreamHelper in order to keep the scoreboard on your tournament stream automatically updated. No additional set up on S.M.A.R.T. is needed for this.</p>
+            <p>On TSH, all you need to do is use the "follow stream/station" feature.</p>
+            <p>First, you must enter the URL for your event on the "Set tournament" button, then click on "Track sets from a stream or station" on the bottom.</p>
+            <p>If your stream or station is not visible on the list, make sure it was correctly created on your tournament in start.gg. Sometimes streams won't show on the list unless at least one set is assigned to it.</p>
+            <p>Once that's done, TSH will automatically update the score once a game ends, and also update to show information on the next set once the current one ends.</p>
+            <p><img src="img/tsh.jpg" class="img-thumbnail mx-auto d-block" alt="How to set up TournamentStreamHelper"></p>
+            <h4>Dynamic "Best Of" Setting for Event Phases</h4>
+            <p>Usually as tournaments go on, sets in your event will change from <em>Best of 3</em> to <em>Best of 5</em> on the finals phase of your event, for example.</p>
+            <p>In order to remove the need to keep the <code>Best Of</code> setting updated on your event, S.M.A.R.T. is also able to update this value based on which phase the currently assigned set is on.</p>
+            <p>start.gg doesn't let you configure the "Best Of" setting of a phase or a round for offline events, but we can work around this by setting a "Best Of" abbreviation on the phase name. S.M.A.R.T. will then detect it and update the value accordingly.</p>
+            <p>Once you create the phase where all sets are supposed to be Best Of 5, for example, just add "BO5" to the name and you should be all set.</p>
+            <p><img src="img/besta.jpg" class="img-thumbnail mx-auto d-block" alt="How to set up a phase name on start.gg"></p>
         </section>
-
+        
         <section id="troubleshooting" class="mb-5">
             <h2>Troubleshooting</h2>
-
-            <h4>"start.gg no longer accepts your token"</h4>
-            <p><a target="_blank" rel="noopener noreferrer" href="https://developer.start.gg/docs/authentication/">Create a new token on start.gg</a> and paste it into the window that opens.</p>
-
-            <h4>S.M.A.R.T. is connected but nothing is reported</h4>
-            <p>Check that the set is assigned to the stream or station you entered, and that it hasn't already been completed on start.gg.</p>
-
-            <h4>It disconnects while the console is on</h4>
-            <p>The console may have gone to sleep or stayed on the HOME menu too long. Close the game and open it again.</p>
-
-            <h4>A set has the wrong winner</h4>
-            <p>If S.M.A.R.T. has been open since it reported the set, fix it in <strong>Set History</strong>. For older sets, use "Swap Results" on <a target="_blank" rel="noopener noreferrer" href="https://startkit.gg/">StartKit</a>:</p>
-            <p><img src="img/startkit.png" class="img-thumbnail mx-auto d-block" alt="StartKit, with the arrow that opens a set and its Swap Results button circled"></p>
-
-            <h4>Something else?</h4>
-            <p>Send us <code>debug.log</code> from the S.M.A.R.T. folder on <a target="_blank" rel="noopener noreferrer" href="https://discord.gg/zecMKvF8b5">Discord</a>.</p>
+            <h4>App says "Timed out" even though the console is turned on and matches are happening.</h4>
+            <p>If this happens, it's either due to the console being put into sleep mode or staying on the HOME menu for too long. This can make the data providers stop working.</p>
+            <p>Closing the game and opening it again restarts the provider and you should be able to connect to the console again.</p>
+            <h4>The app reported swapped results for a set in the past and I can't use the Swap Players button on that set anymore. Is there a way to quickly fix the results?</h4>
+            <p>If you need to swap results of previous sets, we recommend using <a target=”_blank” href="https://startkit.gg/">StartKit (https://startkit.gg/)</a> where a "Swap Results" button should be available for all completed sets.</p>
+            <p><img src="img/startkit.png" class="img-thumbnail mx-auto d-block" alt="How to access StartKit to swap results of previous sets"></p>
         </section>
-
+                
         <section id="contact" class="mb-5">
             <h2>Contact</h2>
-            <p>Feel free to reach us on our <a target="_blank" rel="noopener noreferrer" href="https://discord.gg/zecMKvF8b5">Discord server (https://discord.gg/zecMKvF8b5)</a> if you have any questions. Dedicated support and feature suggestions are currently only available to monthly supporters.</p>
-            <p>You can also <a target="_blank" rel="noopener noreferrer" href="https://x.com/teampolygonbr">DM us on X/Twitter (https://x.com/teampolygonbr)</a> or <a target="_blank" rel="noopener noreferrer" href="mailto:teampolygonbrasil@gmail.com">send us an email (teampolygonbrasil@gmail.com)</a></p>
+            <p>Feel free to reach us on our <a target=”_blank” href="https://discord.gg/zecMKvF8b5">Discord server (https://discord.gg/zecMKvF8b5)</a> if you have any questions, Dedicated support and feature suggestions are currently only available to monthly supporters.<p>
+            <p>You can also <a target=”_blank” href="https://x.com/teampolygonbr">DM us on X/Twitter (https://x.com/teampolygonbr)</a> or <a target=”_blank” href="mailto:teampolygonbrasil@gmail.com">send us an email (teampolygonbrasil@gmail.com)</a></p>
         </section>
     </div>
     
