@@ -91,6 +91,7 @@
     "1338": "Yoshi",
     "1339": "Young Link",
     "1340": "Zelda",
+    "1746": "Random Character",
     "": "Unknown"
   },
   "stages": {
@@ -199,6 +200,8 @@
     "484": "Small Battlefield",
     "497": "Northern Cave",
     "513": "Hollow Bastion",
+    "416": "Mementos",
+    "417": "Yggdrasil’s Altar",
     "None": "Unknown",
     "": "Unknown"
   }
