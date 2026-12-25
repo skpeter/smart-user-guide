@@ -1,0 +1,33 @@
+name: Sync start.gg characters and stages
+
+on:
+  schedule:
+    - cron: "17 9 * * *" # daily, 09:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: sync-mappings
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      COMMIT_MESSAGE_FILE: ${{ github.workspace }}/../commit-message.txt
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Add missing characters and stages
+        env:
+          STARTGG_TOKEN: ${{ secrets.STARTGG_TOKEN }}
+        run: python3 .github/scripts/sync_startgg.py
+
+      # Runs even if one game failed, so the others still get their update.
+      - uses: ./.github/actions/commit-and-publish
+        if: ${{ !cancelled() }}

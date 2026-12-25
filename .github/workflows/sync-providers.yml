@@ -1,0 +1,33 @@
+name: Sync SmartCV provider mappings
+
+# Runs after each start.gg sync (so daily), because it takes its ids from those files.
+on:
+  workflow_run:
+    workflows: ["Sync start.gg characters and stages"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: sync-mappings
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      COMMIT_MESSAGE_FILE: ${{ github.workspace }}/../commit-message.txt
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Add missing characters and stages
+        run: python3 .github/scripts/sync_providers.py
+
+      # Runs even if one app failed, so the others still get their update.
+      - uses: ./.github/actions/commit-and-publish
+        if: ${{ !cancelled() }}

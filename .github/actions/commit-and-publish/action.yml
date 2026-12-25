@@ -1,0 +1,29 @@
+name: Commit and publish mappings
+description: Commit what a sync script changed to main and rebuild the site. Does nothing without changes.
+
+runs:
+  using: composite
+  steps:
+    - name: Commit to main
+      id: commit
+      shell: bash
+      run: |
+        if [ ! -f "$COMMIT_MESSAGE_FILE" ]; then
+          echo "Nothing new."
+          exit 0
+        fi
+        git config user.name "github-actions[bot]"
+        git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+        git add videogames provider_libs
+        git commit -F "$COMMIT_MESSAGE_FILE"
+        git pull --rebase origin main
+        git push origin HEAD:main
+        echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+    # Commits pushed with GITHUB_TOKEN don't trigger a Pages build on their own.
+    - name: Publish to GitHub Pages
+      if: steps.commit.outputs.pushed == 'true'
+      shell: bash
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
