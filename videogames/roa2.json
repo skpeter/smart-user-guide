@@ -1,7 +1,7 @@
 {
   "full_name": "Rivals of Aether II",
   "enabled": true,
-  "providers": ["SmartCV-RoA2"],
+  "providers": ["SmartCV-RoA2", "roa2_game_data_hook"],
   "defaultMaxScore": 3,
   "startggId": 53945,
   "characters": {

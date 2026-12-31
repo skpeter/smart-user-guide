@@ -1,0 +1,32 @@
+{
+  "download": "https://github.com/skpeter/rivals2-game-data-hook/releases",
+  "description": "roa2_game_data_hook: Mod that reads match data directly from Rivals of Aether II.\nDeveloped by skpeter\n\nPROS:\n- Exact stocks, characters, tags and winner, including timeouts\n- No capture card or extra app needed\n\nCONS:\n- Requires UE4SS and the mod on the PC that runs the game\n- Local 1v1 only. No doubles, online matches or replays\n- Cannot detect handwarmers that are played to the end\n\nEXPERIMENTAL PROVIDER!",
+  "discoverable": true,
+  "defaultPort": 4343,
+  "defaultVideogame": "roa2",
+  "connectionType": "tcp",
+  "characters": {
+    "Fleet": 2498,
+    "Zetterburn": 2499,
+    "Wrastor": 2500,
+    "Ranno": 2501,
+    "Maypul": 2502,
+    "Clairen": 2503,
+    "Kragg": 2504,
+    "Loxodont": 2505,
+    "Orcane": 2597,
+    "Forsburn": 2599,
+    "Etalus": 2615,
+    "Olympia": 2619,
+    "Absa": 2709,
+    "Galvan": 2794,
+    "La Reina": 2834,
+    "Gouie": 3252,
+    "Slade": 2953,
+    "Burnette": 3684
+  },
+  "stages": {
+    "Aetherian Forest": null,
+    "Wall Run": null
+  }
+}
